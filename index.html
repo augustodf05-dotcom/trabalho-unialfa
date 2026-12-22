@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel do Dia</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Painel do Dia</h1>
+    <button id="tema" type="button">Modo escuro</button>
+  </header>
+
+  <main>
+    <section class="card clima">
+      <h2>Previsão do tempo</h2>
+      <form id="form-clima">
+        <input id="cidade" aria-label="Cidade" value="Goiânia" required>
+        <button>Buscar</button>
+      </form>
+      <div id="clima" aria-live="polite"></div>
+    </section>
+
+    <section class="card moedas">
+      <h2>Cotação em reais</h2>
+      <select id="moeda" aria-label="Moeda">
+        <option value="USD">Dólar</option>
+        <option value="EUR">Euro</option>
+        <option value="BTC">Bitcoin</option>
+      </select>
+      <div id="cotacao" aria-live="polite"></div>
+      <div class="grafico"><canvas id="grafico"></canvas></div>
+    </section>
+
+    <section class="card">
+      <h2>Próximos feriados</h2>
+      <div id="feriados" aria-live="polite"></div>
+    </section>
+
+    <section class="card">
+      <h2>Cachorro aleatório</h2>
+      <div id="cachorro" aria-live="polite"></div>
+      <button id="novo-cachorro" type="button">Ver outro cachorro</button>
+    </section>
+
+    <section class="card">
+      <h2>Conselho (em inglês)</h2>
+      <div id="conselho" aria-live="polite"></div>
+      <button id="novo-conselho" type="button">Ver outro conselho</button>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
